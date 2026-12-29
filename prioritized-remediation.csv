@@ -1,0 +1,25 @@
+event_id,asset,service,severity,event_type,decision,priority_score,remediation_priority
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,7.5,P1 - Critical
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,7.5,P1 - Critical
+EVENT-0013,LAB-02,Repair,high,access_denied,review,6.5,P1 - Critical
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,6.5,P1 - Critical
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,6.0,P1 - Critical
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,6.0,P1 - Critical
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,6.0,P1 - Critical
+EVENT-0014,LAB-01,Consultation,high,login,review,5.0,P2 - High
+EVENT-0020,LAB-02,Repair,high,login,review,5.0,P2 - High
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,4.5,P2 - High
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,4.5,P2 - High
+EVENT-0005,LAB-03,Repair,high,login,deny,4.0,P2 - High
+EVENT-0009,LAB-02,Repair,low,access_denied,review,3.9,P3 - Medium
+EVENT-0021,LAB-01,Consultation,low,access_denied,review,3.9,P3 - Medium
+EVENT-0004,LAB-02,Consultation,high,login,allow,3.0,P3 - Medium
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,3.0,P3 - Medium
+EVENT-0016,LAB-01,Installation,low,configuration_change,deny,3.0,P3 - Medium
+EVENT-0018,LAB-02,Installation,low,login,review,3.0,P3 - Medium
+EVENT-0002,LAB-02,Installation,low,access_denied,deny,2.6,P3 - Medium
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,2.6,P3 - Medium
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,2.6,P3 - Medium
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,1.5,P4 - Low
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,1.5,P4 - Low
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,1.3,P4 - Low
